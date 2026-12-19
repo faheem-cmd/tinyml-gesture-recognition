@@ -1,0 +1,18 @@
+# Raw recordings are personal data: keep them out of public repositories.
+data/raw/**/*.csv
+
+# Generated model artifacts
+models/*
+!models/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

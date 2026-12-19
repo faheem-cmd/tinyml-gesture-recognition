@@ -1,0 +1,5 @@
+# Python side of the pipeline (data collection, training, quantization, export).
+# Tested target: Python 3.10-3.12.
+tensorflow>=2.15
+numpy>=1.24
+pyserial>=3.5
